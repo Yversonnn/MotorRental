@@ -7,6 +7,10 @@ main {
   min-height: 60vh;
 }
 
+.navbar-logo {
+  object-fit: contain;
+}
+
 .hero {
   background: linear-gradient(90deg, rgba(10, 12, 13, .94), rgba(10, 12, 13, .4)), url('../public/images/rider.jpg') center / cover;
 }
@@ -182,6 +186,10 @@ main {
 }
 
 @media (max-width: 575px) {
+  .navbar-brand {
+    font-size: 1rem;
+  }
+
   .hero-content, .page-heading {
     padding-top: 72px;
     padding-bottom: 72px;

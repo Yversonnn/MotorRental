@@ -8,7 +8,14 @@ function Navbar() {
   return (
     <nav className="navbar navbar-expand-md navbar-dark bg-dark border-top border-secondary" aria-label="Main navigation">
       <div className="container">
-        <Link className="navbar-brand fw-bold" to="/" onClick={() => setMenuOpen(false)}>
+        <Link className="navbar-brand fw-bold d-flex align-items-center gap-2" to="/" onClick={() => setMenuOpen(false)}>
+          <img
+            className="navbar-logo"
+            src={`${process.env.PUBLIC_URL}/images/logo.png`}
+            alt=""
+            width="52"
+            height="40"
+          />
           2MJ Motorbike Rental
         </Link>
 

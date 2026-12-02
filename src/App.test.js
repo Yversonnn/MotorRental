@@ -64,6 +64,7 @@ test('header menu opens and closes when a navigation link is selected', () => {
   const toggle = screen.getByRole('button', { name: 'Toggle navigation' });
   const navigation = screen.getByRole('navigation', { name: 'Main navigation' });
 
+  expect(within(navigation).getByRole('link', { name: '2MJ Motorbike Rental' }).querySelector('img')).toHaveAttribute('src', '/images/logo.png');
   expect(toggle).toHaveAttribute('aria-expanded', 'false');
   fireEvent.click(toggle);
   expect(toggle).toHaveAttribute('aria-expanded', 'true');
