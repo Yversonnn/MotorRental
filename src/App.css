@@ -1,38 +1,198 @@
-.App {
-  text-align: center;
+body {
+  background: #171a1b;
+  color: #f3f2ee;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+main {
+  min-height: 60vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.hero {
+  background: linear-gradient(90deg, rgba(10, 12, 13, .94), rgba(10, 12, 13, .4)), url('../public/images/rider.jpg') center / cover;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.hero-content {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.hero h1, .page-heading h1 {
+  font-size: clamp(3rem, 7vw, 6rem);
+  font-weight: 800;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.hero h1 span {
+  color: #f37b5e;
+}
+
+.hero-description, .section-description, .page-heading p:not(.eyebrow) {
+  max-width: 620px;
+  color: #d3d5d2;
+  line-height: 1.8;
+}
+
+.hero-description {
+  margin: 24px 0;
+}
+
+.eyebrow {
+  color: #ff9a80;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.btn-accent {
+  background: #c64027;
+  border-color: #c64027;
+  color: #fff;
+  font-weight: 700;
+}
+
+.btn-accent:hover, .btn-accent:focus-visible {
+  background: #a9321c;
+  border-color: #a9321c;
+  color: #fff;
+}
+
+.hero-link {
+  display: inline-block;
+  color: #fff;
+  font-weight: 700;
+  margin: 16px 0 0 24px;
+}
+
+.hero-link:hover, .text-link:hover {
+  color: #ffb29f;
+}
+
+.section-padding {
+  padding: 80px 0;
+}
+
+.section-alt, .page-heading {
+  background: #252b2c;
+}
+
+.page-heading {
+  padding: 90px 0;
+  border-bottom: 4px solid #c64027;
+}
+
+.page-heading p:last-child {
+  margin-bottom: 0;
+}
+
+.section-title {
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.notice {
+  color: #c9cfca;
+  font-size: .875rem;
+  margin: 24px 0;
+}
+
+.ride-card, .info-card {
+  background: #252b2c;
+  border-top: 3px solid #c64027;
+  padding: 28px;
+}
+
+.ride-image {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: #fff;
+  margin-bottom: 24px;
+}
+
+.location-map {
+  display: block;
+  width: 100%;
+  height: 350px;
+  border: 0;
+}
+
+.info-card summary {
+  cursor: pointer;
+}
+
+.ride-card h3, .info-card h2, .info-card h3 {
+  font-weight: 700;
+}
+
+.ride-card p:not(.eyebrow), .info-card p:not(.eyebrow):not(.step-number) {
+  color: #d3d5d2;
+}
+
+.ride-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 24px 0;
+}
+
+.ride-price small {
+  font-size: .8rem;
+  font-weight: 400;
+}
+
+.text-link {
+  color: #ff9a80;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.team-section {
+  margin-top: 80px;
+}
+
+.team-description {
+  white-space: pre-line;
+}
+
+.team-image {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: center top;
+  margin-bottom: 24px;
+}
+
+.team-image-placeholder {
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background: #39403f;
+  color: #d3d5d2;
+  font-size: .875rem;
 }
 
-.App-link {
-  color: #61dafb;
+.step-number {
+  color: #f37b5e;
+  font-size: 2rem;
+  font-weight: 800;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+@media (max-width: 575px) {
+  .hero-content, .page-heading {
+    padding-top: 72px;
+    padding-bottom: 72px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .hero-link {
+    margin-left: 0;
+    margin-right: 20px;
+  }
+
+  .section-padding {
+    padding: 60px 0;
   }
 }

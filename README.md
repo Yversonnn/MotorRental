@@ -1,70 +1,65 @@
-# Getting Started with Create React App
+# 2MJ Motorbike Rental redesign
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is an independent frontend concept for [2MJ Motorbike Rental](https://2mjmotorbikerental.com/), not its official website. It uses React, JavaScript, Bootstrap classes, and the Bootswatch Flatly theme. Components are written for this project; Bootstrap's JavaScript components are not used.
 
-## Available Scripts
+## About the business
 
-In the project directory, you can run:
+2MJ is a vehicle rental business in Balibago, Angeles City, Pampanga. Its [about page](https://2mjmotorbikerental.com/about-us/) identifies Jay Perez as the owner and founder. Its [services page](https://2mjmotorbikerental.com/services/) lists motorbikes, scooters, other vehicle rentals, and airport transfers. Its [contact page](https://2mjmotorbikerental.com/contact/) lists its address, hours, and phone number.
 
-### `npm start`
+The original home page relies heavily on a carousel, while rental details and contact information are spread across longer pages. This redesign brings a concise introduction, sample models, and contact information into a clearer mobile-friendly layout.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Pages
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+This is a single-page application using hash routes, so navigation between pages does not reload the site:
 
-### `npm test`
+| Route | Page |
+| --- | --- |
+| `#/` | Introduction and sample motorbike models |
+| `#/about` | Business background and team |
+| `#/how-it-works` | Steps for enquiring about a rental |
+| `#/location` | Address, hours, and map link |
+| `#/contact` | Phone number and rental enquiry guidance |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Unknown routes show the home page.
 
-### `npm run build`
+## Data and assets
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+The files in `src/Data` contain navigation links, shop contact details, sample motorbikes, and team information. Models and team details are based on the client's pages linked above. **All displayed prices are dummy values**, not current rates; models, availability, contact details, and staff information should be confirmed with 2MJ. The site does not accept reservations or payments.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Testimonials are fictional examples, not customer reviews. The enquiry form only previews entered details in the browser; it does not send or save them. The embedded map requires an internet connection and its location should be confirmed with the business.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The landing page photo is an illustrative [Unsplash photograph](https://images.unsplash.com/photo-1558981806-ec527fa84c39), not a photo of the 2MJ fleet. See the [Unsplash license](https://unsplash.com/license).
 
-### `npm run eject`
+Motorbike images are linked from the [original 2MJ services page](https://2mjmotorbikerental.com/services/); they require an internet connection and remain subject to the owner's rights. Obtain permission before publishing the redesign.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Jay's photo was supplied for this project. The other team photos are linked from the [original 2MJ about page](https://2mjmotorbikerental.com/about-us/) and may be outdated. Obtain the necessary permission to use them before publishing.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Run on Windows or macOS
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Install Git and Node.js 20 or newer (Node.js 22 LTS is recommended). In PowerShell on Windows or Terminal on macOS:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```sh
+git clone https://github.com/Yversonnn/MotorRental.git
+cd MotorRental
+npm ci
+npm start
+```
 
-## Learn More
+Open the URL printed in the terminal, usually `http://localhost:3000`. Press `Ctrl+C` to stop the server.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+To run tests and create a production build:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```sh
+npm test -- --watchAll=false
+npm run build
+```
 
-### Code Splitting
+The output is in `build/`. Hash routes work on static hosting without server rewrite rules.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Project structure
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- `src/Pages/`: the five page screens.
+- `src/components/`: reusable header, navigation, and footer.
+- `src/Data/`: sample and business information used by the pages.
+- `src/App.js`: routing and shared layout.
+- `src/App.css`: custom responsive styling.
