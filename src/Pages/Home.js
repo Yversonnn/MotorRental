@@ -36,7 +36,7 @@ function Home() {
             From scooters to motorcycles, explore sample models inspired by the 2MJ fleet.
           </p>
           <p className="notice">{motorbikeNotice}</p>
-          <p className="notice">Ratings are examples for this activity, not actual customer reviews.</p>
+          
           <BikeFilter categories={categories} selected={category} onSelect={setCategory} />
           <div className="row g-4">
             {visibleMotorbikes.map((motorbike) => (
@@ -61,9 +61,7 @@ function Home() {
               </div>
             ))}
           </div>
-          <p className="notice mb-0">
-            Motorbike photos are from the <a href="https://2mjmotorbikerental.com/services/" target="_blank" rel="noopener noreferrer">original 2MJ website</a>.
-          </p>
+          
         </div>
       </section>
 

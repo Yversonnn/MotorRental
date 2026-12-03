@@ -19,7 +19,7 @@ function EnquiryForm() {
     <section className="info-card mt-5">
       <p className="eyebrow">Try the form</p>
       <h2 className="h4">Rental enquiry preview</h2>
-      <p>This is a frontend demo. Nothing is sent or saved; contact 2MJ directly to make an enquiry.</p>
+      
       <form onSubmit={handleSubmit}>
         <div className="row g-3">
           <div className="col-md-6">
