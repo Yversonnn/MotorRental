@@ -28,6 +28,14 @@ test('filters motorbikes by category and restores the full list', () => {
   expect(screen.getByRole('heading', { name: 'Honda Wave 125' })).toBeInTheDocument();
 });
 
+test('each motorbike displays its own fixed example rating', () => {
+  render(<Home />);
+  expect(screen.getByRole('img', { name: 'Example rating for Honda XRM 125: 4 out of 5' })).toBeInTheDocument();
+  expect(screen.getByRole('img', { name: 'Example rating for Honda Wave 125: 5 out of 5' })).toBeInTheDocument();
+
+  expect(screen.getByText(/ratings are examples for this activity/i)).toBeInTheDocument();
+});
+
 test('enquiry form previews details without sending them', () => {
   render(<Contact />);
   fireEvent.change(screen.getByLabelText('Name'), { target: { value: 'Alex' } });

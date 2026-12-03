@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motorbikes, motorbikeNotice } from '../Data/motorbikes';
 import BikeFilter from '../components/BikeFilter';
+import Rating from '../components/Rating';
 import Team from '../components/Team';
 import Testimonials from '../components/Testimonials';
 
@@ -35,6 +36,7 @@ function Home() {
             From scooters to motorcycles, explore sample models inspired by the 2MJ fleet.
           </p>
           <p className="notice">{motorbikeNotice}</p>
+          <p className="notice">Ratings are examples for this activity, not actual customer reviews.</p>
           <BikeFilter categories={categories} selected={category} onSelect={setCategory} />
           <div className="row g-4">
             {visibleMotorbikes.map((motorbike) => (
@@ -53,6 +55,7 @@ function Home() {
                   <p className="ride-price">
                     ₱{motorbike.dailyRatePhp.toLocaleString('en-PH')} <small>/ day, sample rate</small>
                   </p>
+                  <Rating label={motorbike.name} value={motorbike.exampleRating} />
                   <Link className="text-link" to="/contact">Ask about this ride &rarr;</Link>
                 </article>
               </div>

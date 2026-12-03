@@ -147,6 +147,17 @@ main {
   font-weight: 400;
 }
 
+.rating-stars {
+  color: #ff9a80;
+  font-size: 1.4rem;
+  letter-spacing: .04em;
+}
+
+.rating-value {
+  font-size: .875rem;
+  margin: 4px 0 16px;
+}
+
 .text-link {
   color: #ff9a80;
   font-weight: 700;
