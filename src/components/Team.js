@@ -5,7 +5,7 @@ function Team() {
     <>
       <p className="eyebrow">The people behind 2MJ</p>
       <h2 className="section-title">Meet the team.</h2>
-      <p className="notice">Team information is based on the original website and may have changed.</p>
+    
       <div className="row g-4">
         {teamMembers.map((member) => (
           <div className="col-sm-6 col-lg-3" key={member.id}>
@@ -29,9 +29,7 @@ function Team() {
           </div>
         ))}
       </div>
-      <p className="notice mb-0">
-        Team photos include a supplied image of Jay and photos from the <a href="https://2mjmotorbikerental.com/about-us/" target="_blank" rel="noopener noreferrer">original 2MJ website</a>.
-      </p>
+     
     </>
   );
 }

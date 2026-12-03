@@ -36,7 +36,7 @@ function HowitWorks() {
               </article>
             </div>
           </div>
-          <p className="notice mt-4">This concept website does not accept reservations or payments.</p>
+          
           <Link className="btn btn-accent" to="/contact">Contact 2MJ</Link>
           <FAQ />
         </div>
